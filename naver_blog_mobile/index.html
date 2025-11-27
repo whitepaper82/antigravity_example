@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>네이버 블로그</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="top-bar">
+                <button class="icon-btn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+                <h1 class="logo">blog</h1>
+                <div class="right-icons">
+                    <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <button class="icon-btn" aria-label="My Page"><i class="fa-regular fa-user"></i></button>
+                </div>
+            </div>
+            <nav class="category-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active">추천</li>
+                    <li class="nav-item">맛집</li>
+                    <li class="nav-item">일상</li>
+                    <li class="nav-item">IT·컴퓨터</li>
+                    <li class="nav-item">여행</li>
+                    <li class="nav-item">비즈니스</li>
+                    <li class="nav-item">영화</li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="content-area">
+            <!-- Featured Section (Carousel) -->
+            <section class="featured-section">
+                <div class="carousel-container">
+                    <!-- Carousel items will be injected by JS -->
+                </div>
+            </section>
+
+            <!-- Post List -->
+            <section class="post-list-section">
+                <div class="section-header">
+                    <h2>인기 글</h2>
+                </div>
+                <div id="post-list" class="post-list">
+                    <!-- Posts will be injected by JS -->
+                </div>
+                <button id="load-more-btn" class="load-more-btn">더보기 <i class="fa-solid fa-chevron-down"></i></button>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="footer-links">
+                <a href="#">로그인</a>
+                <span class="divider">|</span>
+                <a href="#">PC버전</a>
+                <span class="divider">|</span>
+                <a href="#">고객센터</a>
+            </div>
+            <p class="copyright">© NAVER Corp.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
